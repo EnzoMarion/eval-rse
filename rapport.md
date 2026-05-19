@@ -12,4 +12,16 @@ Je suis un développeur web travaillant sur un projet qui n'est pas optimisé se
 
 ...
 
-Le but et que le projet soit optimisé coté SEO pour que google références mieux, pour ce faire on va alors  
+Le but et que le projet soit optimisé coté SEO pour que google références mieux, pour ce faire on va alors dans un premier temps te fournir mon code du projet, et identifie moi tout se qui le ralentit et ce qu'il y'a a améliorer,
+
+Ensuite donne moi les solutions rapide pour les corriger et qui réduiront le temps de chargement du site car on c'est que 53% des utilisateur mobile quitte le site si il mets plus de 3 secondes a charger.
+
+Puis donne moi le code généré avec les bonne pratique (image en WebP, loading lazy, mise en chache, suppression de bibliothèque JS unitile et police unitile)
+
+Coté css enlève les classe inutilisé, minimise le 
+
+Coté backend on peut aussi optimiser, le sql par exemple toute les requete "select *" et les requete N + 1 adapte les pour une démarche RSE
+
+"plan bd fournie"
+
+Sur un plan RGPD respecter stocker que ce qui est strictement nécéssaire, donc 
