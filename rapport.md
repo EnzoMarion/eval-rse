@@ -24,4 +24,12 @@ Coté backend on peut aussi optimiser, le sql par exemple toute les requete "sel
 
 "plan bd fournie"
 
-Sur un plan RGPD respecter stocker que ce qui est strictement nécéssaire, donc 
+Aussi regarde les features de notre projet et supprime celles qui ne sont pas utiles car comme on le sait le meilleur code est celui qu'on écrit pas
+
+Sur un plan RGPD respecter stocker que ce qui est strictement nécéssaire, donc moins de données et moins de stockage en finalité
+
+puis sur mon fichier de configuration de déploiement, change le pour migrer vers un hébergeur cloud vert (moins polluant)
+
+De plus fait moi un tableau (KPIs) avec avec évolution du score EcoIndex, gain en poids sur nos page, nombre de requete et temps de chargement de la page et un PUE proche de 1.0
+
+Et enfin fait moi des réponses concise mais juste et génère que le code strictement nécéssaire
